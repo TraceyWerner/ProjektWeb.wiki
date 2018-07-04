@@ -72,6 +72,7 @@
     * HTML/CSS Startseite
     * Farbcodes raussuchen
     * Kategoriebilder
+    * Login Bild
 * To-Do Miri:
     * HTML fertig haben
 * To-Do Jacomo:
@@ -87,6 +88,8 @@
 * CSS, PHP, Datenbank fertigstellen
 * To-Do Franziska: 
     * weiter an CSS arbeiten + Startseite PHP usw.
+    * Kategoriebilder
+    * Login Bild
 * To-Do Miri:
 * To-Do Tracey:
 
