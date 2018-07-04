@@ -91,7 +91,10 @@
     * Kategoriebilder
     * Login Bild
 * To-Do Miri:
-* To-Do Tracey:
+* To-Do Tracey: 
+    * DB eingebunden
+    * php mit html connection
+    * login/registrieren/passwort ändern erfolgreich bearbeiten
 
 ## bis 11.7
 * Projekt fertigstellen, Projektdokumentation beginnen
