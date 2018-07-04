@@ -81,24 +81,25 @@
     * SQL Abfragen erstellen (rezepte)
 
 ## bis 4.7
+
+!!! Jacomo Ristow hat die Gruppe verlassen !!!
+
 * CSS, PHP, Datenbank fertigstellen
-* To-Do Franziska:
+* To-Do Franziska: 
+    * weiter an CSS arbeiten + Startseite PHP usw.
 * To-Do Miri:
-* To-Do Jacomo:
 * To-Do Tracey:
 
 ## bis 11.7
 * Projekt fertigstellen, Projektdokumentation beginnen
 * To-Do Franziska:
 * To-Do Miri:
-* To-Do Jacomo:
 * To-Do Tracey:
 
 ## bis 18.7
 * Projektdokumentation fertigstellen
 * To-Do Franziska:
 * To-Do Miri:
-* To-Do Jacomo:
 * To-Do Tracey:
 
 ## bis 25.7
