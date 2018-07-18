@@ -100,6 +100,7 @@
 ## bis 11.7
 * Projekt fertigstellen, Projektdokumentation beginnen
 * To-Do Franziska:
+    * nichts geschafft, wegen Klausurvorbereitungen
 * To-Do Miri:
     * immernoch HTMLs erstellen
 * To-Do Tracey:
@@ -109,6 +110,7 @@
 ## bis 18.7
 * Projektdokumentation fertigstellen
 * To-Do Franziska:
+    * Ziel: bis Sonntag CSS, Bilder usw. fertig stellen 
 * To-Do Miri:
     * HTMLs fertig stellen
 * To-Do Tracey:
