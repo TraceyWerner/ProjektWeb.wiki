@@ -118,5 +118,5 @@
     * Variablen in anderen php Seiten übergeben
     * Alle momentan erstellten Seiten zusammenfügen 
 
-## 25.7
+## bis 25.7
 * Vorstellung des Projektes
