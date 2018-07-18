@@ -74,7 +74,7 @@
     * Kategoriebilder
     * Login Bild
 * To-Do Miri:
-    * HTML fertig haben
+    * HTML 
 * To-Do Jacomo:
     * /
 * To-Do Tracey:
@@ -91,6 +91,7 @@
     * Kategoriebilder
     * Login Bild
 * To-Do Miri:
+    * HTMLs erstellen (auch die fehlenden von Jacomo)
 * To-Do Tracey: 
     * DB eingebunden
     * php mit html connection
@@ -100,12 +101,14 @@
 * Projekt fertigstellen, Projektdokumentation beginnen
 * To-Do Franziska:
 * To-Do Miri:
+    * immernoch HTMLs erstellen
 * To-Do Tracey:
 
 ## bis 18.7
 * Projektdokumentation fertigstellen
 * To-Do Franziska:
 * To-Do Miri:
+    * HTMLs fertig stellen
 * To-Do Tracey:
 
 ## bis 25.7
