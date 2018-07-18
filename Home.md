@@ -113,6 +113,7 @@
     * Ziel: bis Sonntag CSS, Bilder usw. fertig stellen 
 * To-Do Miri:
     * HTMLs fertig stellen
+    * HTMLs in php umbenennen und Links anpassen
 * To-Do Tracey:
     * Persönliche Startseite bearbeiten
     * Variablen in anderen php Seiten übergeben
