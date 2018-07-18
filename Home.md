@@ -66,7 +66,7 @@
     * SQL Abfragen für login/registrieren erstellen
     * SQL Abfragen für favoriten/planer erstellen
 
-## bis 27.6
+## 27.6
 * an CSS, PHP, Datenbank arbeiten
 * To-Do Franziska:
     * HTML/CSS Startseite
@@ -81,7 +81,7 @@
     * DB einbinden
     * SQL Abfragen erstellen (rezepte)
 
-## bis 4.7
+## 4.7
 
 !!! Jacomo Ristow hat die Gruppe verlassen !!!
 
@@ -97,7 +97,7 @@
     * php mit html connection
     * login/registrieren/passwort ändern erfolgreich bearbeiten
 
-## bis 11.7
+## 11.7
 * Projekt fertigstellen, Projektdokumentation beginnen
 * To-Do Franziska:
     * nichts geschafft, wegen Klausurvorbereitungen
@@ -107,7 +107,7 @@
    * weiter wie letzte Woche
     
 
-## bis 18.7
+## 18.7
 * Projektdokumentation fertigstellen
 * To-Do Franziska:
     * Ziel: bis Sonntag CSS, Bilder usw. fertig stellen 
@@ -118,5 +118,5 @@
     * Variablen in anderen php Seiten übergeben
     * Alle momentan erstellten Seiten zusammenfügen 
 
-## bis 25.7
+## 25.7
 * Vorstellung des Projektes
