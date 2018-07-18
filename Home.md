@@ -103,6 +103,9 @@
 * To-Do Miri:
     * immernoch HTMLs erstellen
 * To-Do Tracey:
+    * Persönliche Startseite bearbeiten
+    * Variablen in anderen php Seiten übergeben
+    * Alle momentan erstellten Seiten zusammenfügen 
 
 ## bis 18.7
 * Projektdokumentation fertigstellen
