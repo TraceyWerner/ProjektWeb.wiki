@@ -104,7 +104,7 @@
 * To-Do Miri:
     * immernoch HTMLs erstellen
 * To-Do Tracey:
-   * weiter wie letzte Woche
+   * Rezepte erstellen
     
 
 ## 18.7
@@ -118,6 +118,9 @@
     * Persönliche Startseite bearbeiten
     * Variablen in anderen php Seiten übergeben
     * Alle momentan erstellten Seiten zusammenfügen 
+    * Rezepte erstellen
+    * Bilder hochladen
+    * Alle Rezepte einblenden
 
 ## bis 25.7
 * Vorstellung des Projektes
